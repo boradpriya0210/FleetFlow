@@ -1,0 +1,5 @@
+{
+  "name": "FleetFlow Smart Management",
+  "description": "A comprehensive fleet management system with role-based dashboards for owners, managers, dispatchers, drivers, and customers.",
+  "requestFramePermissions": []
+}
